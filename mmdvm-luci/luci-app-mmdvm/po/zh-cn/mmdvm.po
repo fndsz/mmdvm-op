@@ -39,6 +39,9 @@ msgstr "DMR服务器"
 msgid "DMR Settings"
 msgstr "DMR设置"
 
+msgid "Hoseline"
+msgstr "守听"
+
 msgid "Dashboard"
 msgstr "面板"
 
