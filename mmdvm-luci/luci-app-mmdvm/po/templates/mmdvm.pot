@@ -37,6 +37,9 @@ msgstr ""
 msgid "Dashboard"
 msgstr ""
 
+msgid "Hoseline"
+msgstr ""
+
 msgid "Description"
 msgstr ""
 
